@@ -15,7 +15,7 @@ Response : `M{type:0,data=CG{(main (foo (bar (print)) print) (bar (print))))}}`
 To do this, we must create a hook which requires an event (aka trigger) and an action (a lazy expression). The event will be a reach on "main", `(reach "main" 0)`, and the action will be lazy expression, `'(store 1 (measure (var "A")))`.
 _note: Lazy expressions are denoted as follows: `'<expr>`_
 
-`(hook (reach "main" 0) '(store 1 (measure (var "A"))))`
+`(hook (reach "main" 0 0) '(store 1 (measure (var "A"))))`
 
 ###### 4. Send the attester (me) the stored measurement in store 1.
 
