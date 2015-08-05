@@ -7,7 +7,7 @@
 
 ###### 2. Send the attester (me) the callstack right now.
 
-`(sendme (measure (callstack)))`
+`(measure (callstack))`
 
 Response : `M{type:0,data=CG{(main (foo (bar (print)) print) (bar (print))))}}`
 
