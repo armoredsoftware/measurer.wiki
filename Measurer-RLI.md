@@ -19,7 +19,7 @@ _note: Lazy expressions are denoted as follows: `'<expr>`_
 
 ###### 4. Send the attester (me) the stored measurement in store 1.
 
-`(sendme (load 1))`
+`(load 1)`
 
 Response : `M{type:1,data="37"}`
 
