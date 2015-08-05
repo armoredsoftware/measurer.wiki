@@ -44,7 +44,6 @@ Response : `M{type:1,data="37"}`
 | measure           | FEATURE *f*                       | MEASUREMENT | Measures a specific feature of target.                                                     |
 | measure_callstack | -                                 | MEASUREMENT | Measures callstack of target.                                                              |
 | mem               | STRING *address*, STRING *format* | FEATURE     | Creates a feature for a specific memory address to be interpreted with a specific format. |
-| sendme            | MEASUREMENT *m*                   | VOID        | Sends the caller (attester) a measurement.                                                 |
 | store             | INT *store_id*, MEASUREMENT *m*   | VOID        | Stores a measurement away in a store.                                                      |
 | var               | STRING *var_name*                 | FEATURE     | Creates a feature for a specific target variable, by source code variable name.            |
 
